@@ -40,6 +40,11 @@ const rosDistributions = [
     label: 'ROS 2',
   },
   {
+    title: 'Kilted Kaiju',
+    link: 'https://docs.ros.org/en/kilted/',
+    label: 'ROS 2',
+  },    
+  {
     title: 'C Turtle',
     link: 'https://wiki.ros.org/cturtle',
     label: 'ROS 1',
